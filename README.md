@@ -1,13 +1,12 @@
 # Hola, soy Ricardo
 
-Trabajo en ciberseguridad desde Costa Rica. Aquí comparto herramientas que hago para mis propios equipos, por si le sirven a alguien más. Todo está en español, con versión en inglés.
+Trabajo en ciberseguridad desde Costa Rica. Aquí comparto, en español, herramientas y guías que hago para mis propios equipos, por si le sirven a alguien más.
 
-*I work in cybersecurity in Costa Rica. I share tools I make for my own machines, documented in Spanish and English.*
+## Proyectos
 
-## Proyectos / Projects
+- **[servidor-en-casa](https://github.com/moka-homelab/servidor-en-casa):** guía paso a paso para convertir una PC con Windows en su propio servidor.
+- **[docker-watchdog](https://github.com/ricardovargasa2788/docker-watchdog):** detecta cuando Docker Desktop se cuelga, guarda evidencia y lo recupera.
+- **[actualizar-equipos](https://github.com/ricardovargasa2788/actualizar-equipos):** mantiene al día las computadoras de su familia.
+- **[planificador-quincenal](https://github.com/ricardovargasa2788/planificador-quincenal):** presupuesto por quincena que funciona en su navegador.
 
-- **[docker-watchdog](https://github.com/ricardovargasa2788/docker-watchdog)**
-  - Detecta cuando Docker Desktop se cuelga en Windows, guarda evidencia y lo recupera.
-  - *Detects when Docker Desktop hangs on Windows, saves evidence and recovers it.*
-
-Son proyectos personales y no representan a mi empleador. / *Personal projects; they do not represent my employer.*
+Son proyectos personales y no representan a mi empleador.
