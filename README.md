@@ -24,7 +24,7 @@ Revisa la seguridad de su PC con Windows y le dice cómo mejorarla.
 
 ### [planificador-quincenal](https://github.com/ricardovargasa2788/planificador-quincenal)
 
-Presupuesto por quincena que funciona en su navegador.
+Presupuesto por quincena que funciona en su navegador. **[Abrirlo](https://ricardovargasa2788.github.io/planificador-quincenal/)**
 
 <a href="https://github.com/ricardovargasa2788/planificador-quincenal"><img src="https://raw.githubusercontent.com/ricardovargasa2788/planificador-quincenal/main/imagenes/uso.gif" alt="planificador-quincenal en uso" width="560"></a>
 
